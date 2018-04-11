@@ -5,3 +5,5 @@ Diseño de Hardware
 * [Selección de Sonido](https://github.com/Lira-Electronica/HardwareL/wiki/Selecci%C3%B3n-de-Sonido)
 
 Diseño de Software
+* [Utilización DEMOQE](https://github.com/Lira-Electronica/FirmwareL/wiki/DEMOQE128)
+* [CodeWarrior](https://github.com/Lira-Electronica/FirmwareL/wiki/CodeWarrior--Comunicacion-Serial)
