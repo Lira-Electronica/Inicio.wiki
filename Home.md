@@ -16,6 +16,6 @@ Se define _octava_ como la secuencia de las notas musicales, es decir, la distan
 
 ![Lira](https://github.com/Lira-Electronica/Inicio/blob/master/Lira.JPG)
 
-_Figura 1: Instrumento a realizar, Lira_
+_**Figura 1: Instrumento a realizar, Lira**_
 
 Este proyecto tiene como objetivo principal la emisión de distintos tipos de sonidos mediante la ejecución de un instrumento de percusión, en este caso una lira electrónica. Estos sonidos dependen de la melodía que el músico desee entonar. Para emitir estos sonidos, se utilizaron cuatro sensores con funciones distintas dentro del proyecto, dos sensores analógicos y dos sensores digitales.
