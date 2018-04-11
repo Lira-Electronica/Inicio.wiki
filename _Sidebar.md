@@ -9,5 +9,6 @@ Diseño de Firmware
 * [CodeWarrior](https://github.com/Lira-Electronica/FirmwareL/wiki/CodeWarrior--Comunicacion-Serial)
 
 Diseño de Software
-* [Processing]()
-* []()
+* [Interrupciones](https://github.com/Lira-Electronica/SoftwareL/wiki/Interrupciones)
+* [Generar Sonidos](https://github.com/Lira-Electronica/SoftwareL/wiki/Generar-Sonidos)
+* 
