@@ -11,4 +11,4 @@ Diseño de Firmware
 Diseño de Software
 * [Interrupciones](https://github.com/Lira-Electronica/SoftwareL/wiki/Interrupciones)
 * [Generar Sonidos](https://github.com/Lira-Electronica/SoftwareL/wiki/Generar-Sonidos)
-* [Interfaz]()
+* [Interfaz Gráfica](https://github.com/Lira-Electronica/SoftwareL/wiki/Interfaz-Gr%C3%A1fica)
