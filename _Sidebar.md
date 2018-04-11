@@ -6,7 +6,7 @@ Diseño de Hardware
 
 Diseño de Firmware
 * [Utilización DEMOQE](https://github.com/Lira-Electronica/FirmwareL/wiki/DEMOQE128)
-* [CodeWarrior](https://github.com/Lira-Electronica/FirmwareL/wiki/CodeWarrior--Comunicacion-Serial)
+* [CodeWarrior](https://github.com/Lira-Electronica/FirmwareL/wiki/Comunicacion-Serial-en-CodeWarrior)
 
 Diseño de Software
 * [Interrupciones](https://github.com/Lira-Electronica/SoftwareL/wiki/Interrupciones)
